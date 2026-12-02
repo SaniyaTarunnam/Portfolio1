@@ -7,237 +7,231 @@
 <meta name="description" content="Saniya Tarunnam, final-year B.Tech IT student. MERN stack, Java full stack, AWS and AI/ML. AWS Certified Cloud Practitioner and SAP Certified ABAP Backend Developer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#F6F8FB; --panel:#FFFFFF; --ink:#172033; --muted:#566178;
-  --line:#D8DEE9; --accent:#2A4BD7; --accent-soft:#E6EBFC; --todo:#FFF1C2;
-  --head:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
-  --body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--body)}
-a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.layout{max-width:1080px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:260px 1fr;gap:56px}
-aside{position:sticky;top:0;align-self:start;padding:48px 0}
-aside h1{font:700 2rem/1.1 var(--head);margin:0 0 8px}
-aside p{margin:0 0 24px;color:var(--muted)}
-nav ul{list-style:none;margin:0 0 24px;padding:0;border-left:2px solid var(--line)}
-nav a{display:block;padding:6px 14px;text-decoration:none;color:var(--muted)}
-nav a:hover{color:var(--ink);border-left:2px solid var(--accent);margin-left:-2px}
-.links a{display:block;margin-bottom:6px}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:500;margin-bottom:18px}
-main{padding:48px 0 80px}
-section{padding-bottom:48px;margin-bottom:48px;border-bottom:1px solid var(--line)}
-section:last-child{border-bottom:0}
-h2{font:700 1.6rem/1.2 var(--head);margin:0 0 16px}
-h3{font:700 1.1rem/1.3 var(--head);margin:0 0 4px}
-.lede{font:500 1.5rem/1.35 var(--head);margin:0 0 24px;max-width:30em}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.facts div{background:var(--panel);padding:14px 16px}
-.facts dt{font-size:.85rem;color:var(--muted)}
-.facts dd{margin:0;font-weight:500}
-dl{margin:0}
-.entry{margin-bottom:28px}
-.meta{color:var(--muted);font-size:.95rem;margin:0 0 6px}
-.project{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px;margin-bottom:20px}
-.project dl{display:grid;grid-template-columns:90px 1fr;gap:6px 16px;margin-top:12px}
-.project dt{color:var(--muted);font-size:.95rem}
-.project dd{margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
-.chips li{background:var(--accent-soft);padding:4px 12px;border-radius:999px;font-size:.92rem}
-.skill-group{margin-bottom:20px}
-.skill-group h3{margin-bottom:8px}
-.todo{background:var(--todo);padding:1px 6px;border-radius:4px}
-ul.plain{padding-left:20px;margin:0 0 20px}
-ul.plain li{margin-bottom:6px}
-@media(max-width:820px){
-  .layout{grid-template-columns:1fr;gap:0}
-  aside{position:static;padding:32px 0 0}
-  nav ul{display:flex;flex-wrap:wrap;border-left:0;gap:4px}
-  nav a{padding:4px 10px;border:1px solid var(--line);border-radius:999px}
-  .project dl{grid-template-columns:1fr}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Yellow text (class="todo") = still needs your real link. Replace it, then remove the class. -->
-<div class="layout">
+<script>document.documentElement.classList.add("js")</script>
 
-<aside>
-  <h1>Saniya Tarunnam</h1>
-  <p>Final-year IT student building full-stack and cloud applications.</p>
-  <nav aria-label="Sections">
-    <ul>
-      <li><a href="#summary">Summary</a></li>
-      <li><a href="#experience">Internships</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-  <div class="links">
-    <a href="https://github.com/SaniyaTarunnam">GitHub</a>
-    <a href="https://www.linkedin.com/in/saniya-tarunnam-4995942a4">LinkedIn</a>
-    <a href="mailto:saniyatarunnam03@gmail.com">saniyatarunnam03@gmail.com</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home">Saniya<span class="grad">.</span></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Internships</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </div>
-</aside>
+</header>
 
 <main>
-  <section id="summary">
-    <p class="lede">I build full-stack web applications and deploy them on the cloud.</p>
-    <p>I'm a final-year B.Tech Information Technology student with three internships in full stack development, AWS cloud computing and AI/ML. I work in Python and Java, build with the MERN stack and Spring Boot, and deploy on AWS. I hold the AWS Certified Cloud Practitioner and SAP Certified ABAP Backend Developer certifications, and I'm looking for entry-level software roles where I can apply them.</p>
-    <dl class="facts">
-      <div><dt>Degree</dt><dd>B.Tech, Information Technology</dd></div>
-      <div><dt>College</dt><dd>Gudlavalleru Engineering College</dd></div>
-      <div><dt>CGPA</dt><dd>8.35</dd></div>
-      <div><dt>Graduation</dt><dd>2027</dd></div>
-      <div><dt>Location</dt><dd>Machilipatnam, Andhra Pradesh</dd></div>
-      <div><dt>Languages</dt><dd>English, Telugu, Hindi</dd></div>
-    </dl>
-  </section>
-
-  <section id="experience">
-    <h2>Internships</h2>
-    <div class="entry">
-      <h3>AI/ML intern</h3>
-      <p class="meta">June 2026 – August 2026</p>
-      <ul class="plain">
-        <li>Built and trained machine learning models to solve predictive problems.</li>
-        <li>Cleaned data and tuned algorithms to improve model accuracy and performance.</li>
-      </ul>
+<div class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <p class="hello">Hello, I'm</p>
+      <h1><span class="grad">Saniya</span> Tarunnam</h1>
+      <p class="typing" id="typing" aria-live="off">Full stack developer</p>
+      <p class="blurb">Final-year IT student who builds web apps with React, Node.js and Spring Boot, and deploys them on AWS.</p>
+      <div class="btns">
+        <a class="btn main" href="#projects">See my work</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
     </div>
-    <div class="entry">
-      <h3>AWS cloud computing intern</h3>
-      <p class="meta">January 2026 – March 2026</p>
-      <ul class="plain">
-        <li>Studied cloud fundamentals, deployment models and core AWS services.</li>
-        <li>Completed hands-on tasks on cloud infrastructure.</li>
-      </ul>
+    <div class="code" aria-hidden="true">
+      <div class="dots"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> saniya = {
+  role: <span class="s">"Full Stack &amp; Cloud Developer"</span>,
+  stack: [<span class="s">"React"</span>, <span class="s">"Node.js"</span>,
+          <span class="s">"Spring Boot"</span>, <span class="s">"AWS"</span>],
+  certified: [<span class="s">"AWS Cloud Practitioner"</span>,
+              <span class="s">"SAP ABAP"</span>],
+  internships: <span class="c">3</span>,
+  graduating: <span class="c">2027</span>
+};</pre>
     </div>
-    <div class="entry">
-      <h3>Full stack development intern</h3>
-      <p class="meta">May 2025 – July 2025</p>
-      <ul class="plain">
-        <li>Worked on full-stack applications, connecting front end and back end.</li>
-        <li>Built responsive web pages and improved database connectivity.</li>
-      </ul>
+  </div>
+</div>
+
+<div class="strip" aria-hidden="true">
+  <div>
+    <span>Python</span><span>Java</span><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Spring Boot</span><span>Flask</span><span>MySQL</span><span>AWS</span><span>SAP ABAP</span>
+    <span>Python</span><span>Java</span><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Spring Boot</span><span>Flask</span><span>MySQL</span><span>AWS</span><span>SAP ABAP</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about reveal">
+    <div>
+      <h2>About <span class="grad">me</span></h2>
+      <p>I'm a final-year B.Tech Information Technology student with three internships in full stack development, AWS cloud computing and AI/ML. I work in Python and Java, build with the MERN stack and Spring Boot, and deploy on AWS.</p>
+      <p>I hold the AWS Certified Cloud Practitioner and SAP Certified ABAP Backend Developer certifications, and I'm looking for entry-level software roles where I can put them to work.</p>
+      <p class="loc">Machilipatnam, Andhra Pradesh · English, Telugu, Hindi</p>
     </div>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-
-    <article class="project">
-      <h3>BudgetWise</h3>
-      <p class="meta">Personal finance budget management system</p>
-      <p>A full-stack finance app with interactive dashboards for tracking income, expenses and monthly budget limits. It gives real-time insights and category-wise spending analytics through a responsive UI, REST APIs and a secure MySQL database.</p>
-      <dl>
-        <dt>Tech</dt><dd>React.js, Spring Boot, MySQL, REST APIs</dd>
-        <dt>Links</dt><dd><a href="https://github.com/SaniyaTarunnam/BudgetWise-Personal-Finance-Budget-Management-System">GitHub repo</a> · <a href="https://saniyatarunnam.github.io/BudgetWise-Personal-Finance-Budget-Management-System/">Live demo</a></dd>
-      </dl>
-    </article>
-
-    <article class="project">
-      <h3>LearnHub</h3>
-      <p class="meta">Skill enhancement and learning platform</p>
-      <p>A full-stack learning platform with dynamic dashboards for course management and self-paced learning, for both students and educators.</p>
-      <dl>
-        <dt>Tech</dt><dd>MERN stack (MongoDB, Express, React, Node.js)</dd>
-        <dt>Links</dt><dd><a href="https://github.com/SaniyaTarunnam/LearnHub-Your-Center-for-Skill-Enhancement">GitHub repo</a> · <a href="https://saniyatarunnam.github.io/LearnHub-Your-Center-for-Skill-Enhancement/">Live demo</a></dd>
-      </dl>
-    </article>
-
-    <article class="project">
-      <h3>HomeMade Pickles &amp; Snacks</h3>
-      <p class="meta">Cloud-hosted food ordering platform</p>
-      <p>A platform that sells handcrafted, preservative-free traditional foods, with scalable order and subscription management, hosted on AWS.</p>
-      <dl>
-        <dt>Tech</dt><dd>Flask, AWS EC2</dd>
-        <dt>Links</dt><dd><a href="https://github.com/SaniyaTarunnam/HomeMade-Pickles-Snack">GitHub repo</a> · <a href="https://saniyatarunnam.github.io/HomeMade-Pickles-Snack/">Live demo</a></dd>
-      </dl>
-    </article>
-
-    <article class="project">
-      <h3>Skill Swap For All</h3>
-      <p class="meta">Web platform for exchanging skills</p>
-      <p>A web application where users exchange skills with each other. It handles user input and matches people by skills.</p>
-      <dl>
-        <dt>Links</dt><dd><a href="https://github.com/SaniyaTarunnam/Skill-Swap-for-All">GitHub repo</a> · <a href="https://saniyatarunnam.github.io/Skill-Swap-for-All/">Live demo</a></dd>
-      </dl>
-    </article>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skill-group"><h3>Programming</h3>
-      <ul class="chips"><li>Python</li><li>Java</li><li>SAP ABAP</li></ul></div>
-    <div class="skill-group"><h3>Web development</h3>
-      <ul class="chips"><li>HTML</li><li>CSS</li><li>React.js</li><li>Node.js</li><li>MongoDB</li><li>Spring Boot</li><li>Flask</li><li>MySQL</li><li>REST APIs</li></ul></div>
-    <div class="skill-group"><h3>Cloud</h3>
-      <ul class="chips"><li>AWS (EC2, core services)</li></ul></div>
-    <div class="skill-group"><h3>AI and ML</h3>
-      <ul class="chips"><li>Machine learning models</li><li>Data cleaning</li><li>Deep learning foundations</li></ul></div>
-    <div class="skill-group"><h3>Tools</h3>
-      <ul class="chips"><li>Git &amp; GitHub</li><li>VS Code</li></ul></div>
-    <div class="skill-group"><h3>Soft skills</h3>
-      <ul class="chips"><li>Communication</li><li>Teamwork</li></ul></div>
-  </section>
-
-  <section id="certifications">
-    <h2>Certifications</h2>
-    <h3>Professional certifications</h3>
-    <ul class="plain">
-      <li>AWS Certified Cloud Practitioner</li>
-      <li>SAP Certified Backend Developer, ABAP</li>
-      <li>Digital Skills Readiness Program, Java Full Stack, Wipro TalentNext</li>
-    </ul>
-    <h3>Internship certificates</h3>
-    <ul class="plain">
-      <li>Full Stack Development internship</li>
-      <li>AWS Cloud Computing internship</li>
-      <li>AI/ML internship</li>
-    </ul>
-    <h3>Courses and badges</h3>
-    <ul class="plain">
-      <li>AI Fundamentals badge, IBM SkillsBuild</li>
-      <li>Deep Learning Foundations for AI and Gen AI, Udemy</li>
-      <li>Quantum Fundamentals, Qubitech</li>
-    </ul>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <div class="entry">
-      <h3>B.Tech, Information Technology</h3>
-      <p class="meta">Seshadri Rao Gudlavalleru Engineering College · 2023 – present</p>
-      <p>CGPA 8.35.</p>
+    <div class="stats">
+      <div class="stat glass"><b data-to="8.35" data-dec="2">8.35</b><span>CGPA</span></div>
+      <div class="stat glass"><b data-to="3">3</b><span>Internships</span></div>
+      <div class="stat glass"><b data-to="4">4</b><span>Projects</span></div>
+      <div class="stat glass"><b data-to="3">3</b><span>Industry certifications</span></div>
     </div>
-    <div class="entry">
-      <h3>Intermediate (MPC)</h3>
-      <p class="meta">Sree Padmavathi Hindu Junior College · 2021 – 2023</p>
-      <p>88.4%.</p>
-    </div>
-    <div class="entry">
-      <h3>SSC</h3>
-      <p class="meta">Jai Hind Montessori E.M High School</p>
-      <p>93%.</p>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>I'm open to entry-level software roles. The fastest way to reach me is email.</p>
-    <p><a href="mailto:saniyatarunnam03@gmail.com">saniyatarunnam03@gmail.com</a><br>
-    <a href="https://github.com/SaniyaTarunnam">github.com/SaniyaTarunnam</a><br>
-    <a href="https://www.linkedin.com/in/saniya-tarunnam-4995942a4">linkedin.com/in/saniya-tarunnam-4995942a4</a></p>
-  </section>
+<section id="experience">
+  <div class="wrap">
+    <h2 class="reveal">My <span class="grad">internships</span></h2>
+    <div class="timeline">
+      <div class="tl glass reveal">
+        <h3>AI/ML intern</h3>
+        <p class="meta">June 2026 – August 2026</p>
+        <ul>
+          <li>Built and trained machine learning models to solve predictive problems.</li>
+          <li>Cleaned data and tuned algorithms to improve model accuracy and performance.</li>
+        </ul>
+      </div>
+      <div class="tl glass reveal">
+        <h3>AWS cloud computing intern</h3>
+        <p class="meta">January 2026 – March 2026</p>
+        <ul>
+          <li>Studied cloud fundamentals, deployment models and core AWS services.</li>
+          <li>Completed hands-on tasks on cloud infrastructure.</li>
+        </ul>
+      </div>
+      <div class="tl glass reveal">
+        <h3>Full stack development intern</h3>
+        <p class="meta">May 2025 – July 2025</p>
+        <ul>
+          <li>Worked on full-stack applications, connecting front end and back end.</li>
+          <li>Built responsive web pages and improved database connectivity.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="reveal">Featured <span class="grad">projects</span></h2>
+    <div class="grid">
+      <article class="card glass reveal">
+        <div class="banner" aria-hidden="true">💰</div>
+        <div class="body">
+          <h3>BudgetWise</h3>
+          <p class="meta">Personal finance budget management system</p>
+          <p>Interactive dashboards for tracking income, expenses and monthly budget limits, with real-time insights and category-wise spending analytics.</p>
+          <ul class="chips"><li>React.js</li><li>Spring Boot</li><li>MySQL</li><li>REST APIs</li></ul>
+          <a class="link" href="https://github.com/SaniyaTarunnam/BudgetWise-Personal-Finance-Budget-Management-System">View code on GitHub</a>
+        </div>
+      </article>
+      <article class="card glass reveal">
+        <div class="banner" aria-hidden="true">📚</div>
+        <div class="body">
+          <h3>LearnHub</h3>
+          <p class="meta">Skill enhancement and learning platform</p>
+          <p>Dynamic dashboards for course management and self-paced learning, for both students and educators.</p>
+          <ul class="chips"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul>
+          <a class="link" href="https://github.com/SaniyaTarunnam/LearnHub-Your-Center-for-Skill-Enhancement">View code on GitHub</a>
+        </div>
+      </article>
+      <article class="card glass reveal">
+        <div class="banner" aria-hidden="true">🥭</div>
+        <div class="body">
+          <h3>HomeMade Pickles &amp; Snacks</h3>
+          <p class="meta">Cloud-hosted food ordering platform</p>
+          <p>Sells handcrafted, preservative-free traditional foods, with scalable order and subscription management hosted on AWS.</p>
+          <ul class="chips"><li>Flask</li><li>AWS EC2</li></ul>
+          <a class="link" href="https://github.com/SaniyaTarunnam/HomeMade-Pickles-Snack">View code on GitHub</a>
+        </div>
+      </article>
+      <article class="card glass reveal">
+        <div class="banner" aria-hidden="true">🤝</div>
+        <div class="body">
+          <h3>Skill Swap For All</h3>
+          <p class="meta">Web platform for exchanging skills</p>
+          <p>A place where people trade skills with each other. It handles user input and matches people by skills.</p>
+          <a class="link" href="https://github.com/SaniyaTarunnam/Skill-Swap-for-All">View code on GitHub</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="reveal">My <span class="grad">skills</span></h2>
+    <div class="skills">
+      <div class="box glass reveal"><h3>Programming</h3><ul class="chips"><li>Python</li><li>Java</li><li>SAP ABAP</li></ul></div>
+      <div class="box glass reveal"><h3>Web development</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>React.js</li><li>Node.js</li><li>MongoDB</li><li>Spring Boot</li><li>Flask</li><li>MySQL</li><li>REST APIs</li></ul></div>
+      <div class="box glass reveal"><h3>Cloud</h3><ul class="chips"><li>AWS (EC2, core services)</li></ul></div>
+      <div class="box glass reveal"><h3>AI and ML</h3><ul class="chips"><li>Machine learning models</li><li>Data cleaning</li><li>Deep learning foundations</li></ul></div>
+      <div class="box glass reveal"><h3>Tools</h3><ul class="chips"><li>Git &amp; GitHub</li><li>VS Code</li></ul></div>
+      <div class="box glass reveal"><h3>Soft skills</h3><ul class="chips"><li>Communication</li><li>Teamwork</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <h2 class="reveal"><span class="grad">Certifications</span></h2>
+    <div class="certs reveal">
+      <div class="cert"><span class="ico" aria-hidden="true">☁️</span><small>Cloud</small><strong>AWS Certified Cloud Practitioner</strong></div>
+      <div class="cert"><span class="ico" aria-hidden="true">🛠️</span><small>Backend</small><strong>SAP Certified Backend Developer, ABAP</strong></div>
+      <div class="cert"><span class="ico" aria-hidden="true">🎓</span><small>Wipro TalentNext</small><strong>Digital Skills Readiness Program, Java Full Stack</strong></div>
+    </div>
+    <div class="more reveal">
+      <h3>Internship certificates</h3>
+      <ul class="chips"><li>Full Stack Development</li><li>AWS Cloud Computing</li><li>AI/ML</li></ul>
+      <h3>Courses and badges</h3>
+      <ul class="chips"><li>AI Fundamentals badge, IBM SkillsBuild</li><li>Deep Learning Foundations for AI and Gen AI, Udemy</li><li>Quantum Fundamentals, Qubitech</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="reveal"><span class="grad">Education</span></h2>
+    <div class="timeline">
+      <div class="tl glass reveal">
+        <h3>B.Tech, Information Technology</h3>
+        <p class="meta">Seshadri Rao Gudlavalleru Engineering College · 2023 – present</p>
+        <p>CGPA 8.35</p>
+      </div>
+      <div class="tl glass reveal">
+        <h3>Intermediate (MPC)</h3>
+        <p class="meta">Sree Padmavathi Hindu Junior College · 2021 – 2023</p>
+        <p>88.4%</p>
+      </div>
+      <div class="tl glass reveal">
+        <h3>SSC</h3>
+        <p class="meta">Jai Hind Montessori E.M High School</p>
+        <p>93%</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="box glass reveal">
+      <h2>Let's work <span class="grad">together</span></h2>
+      <p>I'm open to entry-level software roles. The fastest way to reach me is email.</p>
+      <div class="btns">
+        <a class="btn main" href="mailto:saniyatarunnam03@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/saniya-tarunnam-4995942a4">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/SaniyaTarunnam">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
-</div>
+<footer>© 2026 Saniya Tarunnam</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
